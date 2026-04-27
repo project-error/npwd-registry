@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "apps": [
+    {
+      "id": "weather",
+      "name": "Weather",
+      "description": "Real-time in-game weather with forecast and widgets.",
+      "author": "project-error",
+      "icon": "cloud-sun",
+      "category": "utility",
+      "repository": "https://github.com/project-error/npwd-weather",
+      "latest": {
+        "version": "1.0.0",
+        "downloadUrl": "https://github.com/project-error/npwd-weather/releases/download/v1.0.0/npwd-weather.zip",
+        "sha256": "placeholder",
+        "releasedAt": "2026-04-20"
+      }
+    },
+    {
+      "id": "racing",
+      "name": "Racing",
+      "description": "Street racing app with leaderboards and GPS routes.",
+      "author": "project-error",
+      "icon": "flag",
+      "category": "game",
+      "repository": "https://github.com/project-error/npwd-racing",
+      "latest": {
+        "version": "1.0.0",
+        "downloadUrl": "https://github.com/project-error/npwd-racing/releases/download/v1.0.0/npwd-racing.zip",
+        "sha256": "placeholder",
+        "releasedAt": "2026-04-20"
+      }
+    },
+    {
+      "id": "bets",
+      "name": "Bets",
+      "description": "Place and track bets with other players.",
+      "author": "project-error",
+      "icon": "dice",
+      "category": "game",
+      "repository": "https://github.com/project-error/npwd-bets",
+      "latest": {
+        "version": "1.0.0",
+        "downloadUrl": "https://github.com/project-error/npwd-bets/releases/download/v1.0.0/npwd-bets.zip",
+        "sha256": "placeholder",
+        "releasedAt": "2026-04-20"
+      }
+    },
+    {
+      "id": "health",
+      "name": "Health",
+      "description": "Track your character's health, hunger, and thirst.",
+      "author": "project-error",
+      "icon": "activity",
+      "category": "utility",
+      "repository": "https://github.com/project-error/npwd-health",
+      "latest": {
+        "version": "1.0.0",
+        "downloadUrl": "https://github.com/project-error/npwd-health/releases/download/v1.0.0/npwd-health.zip",
+        "sha256": "placeholder",
+        "releasedAt": "2026-04-20"
+      }
+    }
+  ]
+}
